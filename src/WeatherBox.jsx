@@ -18,6 +18,7 @@ setWeatherInfo(newInfo);
 }
 
    return ( <div>
+    <h3 style={{textAlign: "center"}}>Created by PUSHPENDRA KOSHTA &#x2764;&#xFE0F;</h3>
     <SerchBox updateInfo={updateInfo}  />
     <InfoBox info={weatherinfo} />
 
